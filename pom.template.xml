@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Static descriptor for the Maven Central publication; nothing reads it during a build. The
+     public repository release workflow signs the jars and uploads them with this POM. -->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.messag</groupId>
+  <artifactId>messagio-java</artifactId>
+  <version>@VERSION@</version>
+  <packaging>jar</packaging>
+  <name>Messagio Java SDK</name>
+  <description>Messagio server SDK: messages, email, push, CRM and webhooks. No runtime dependencies.</description>
+  <url>https://github.com/autopus-ai/messagio-java</url>
+  <organization>
+    <name>Messagio Inc.</name>
+    <url>https://messag.io</url>
+  </organization>
+  <licenses>
+    <license>
+      <name>Apache-2.0</name>
+      <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <name>Messagio</name>
+      <email>support@messag.io</email>
+      <organization>Messagio Inc.</organization>
+      <organizationUrl>https://messag.io</organizationUrl>
+    </developer>
+  </developers>
+  <scm>
+    <url>https://github.com/autopus-ai/messagio-java</url>
+    <connection>scm:git:https://github.com/autopus-ai/messagio-java.git</connection>
+  </scm>
+  <properties>
+    <maven.compiler.release>21</maven.compiler.release>
+  </properties>
+</project>
